@@ -1,0 +1,8 @@
+Cidade, 01/09/2023.
+01. Posto de Serviço: Unidade Exemplo.
+02. Eu, Fulano de Tal RE 100, recebi o serviço de Beltrana da Silva RE 101 do período das 18:00 às 06:00 hs.
+03. Escala de Serviço: Fulano de Tal RE 100, horário 06:00 às 18:00 hs.
+04. Materiais carga do posto: 01 livro de atas, 02 rádios, 02 lanternas.
+05. Supervisão:
+06. Ocorrências: Lâmpada do corredor do bloco B queimada, comunicado à manutenção.
+07. Passagem de Serviço: Passo o serviço para Ciclano Souza RE 102 às 18:00 hs conforme segue.

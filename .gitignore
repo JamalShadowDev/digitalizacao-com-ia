@@ -1,0 +1,10 @@
+# Ambiente Python
+.venv/
+__pycache__/
+
+# Dados com informações pessoais (LGPD) — nunca versionar.
+# A "/" inicial restringe à raiz: as pastas *_exemplo/ (dados fictícios) são versionadas.
+/atas/
+/impressos/
+/gabaritos/
+/saidas/

@@ -1,0 +1,43 @@
+{
+  "arquivo": "2023-09_exemplo.pdf",
+  "pagina": 1,
+  "ano": "2023",
+  "mes": "09",
+  "empresa": "exemplo",
+  "imagem": "imagens/2023-09_exemplo/p001.jpg",
+  "qualidade": {
+    "tinta_pct": 9.1,
+    "em_branco": false,
+    "nitidez": 2678.1,
+    "borrada": false,
+    "inclinacao_graus": 0.25
+  },
+  "tesseract": {
+    "texto": "Cdade, Ol/09 2O23 ... (OCR clássico não lê manuscrito)",
+    "tempo_s": 0.7
+  },
+  "llm": {
+    "transcricao": "Cidade, 01/09/2023.\n01. Posto de Serviço: Unidade Exemplo.\n02. Eu, Fulano de Tal RE 100, recebi o serviço de Beltrana da Silva RE 101 ...\n06. Ocorrências: Lâmpada do corredor do bloco B queimada, comunicado à manutenção.\n07. Passagem de Serviço: Passo o serviço para Ciclano Souza RE 102 às 18:00 hs.",
+    "loop_cortado": false,
+    "tempo_transcricao_s": 148.0,
+    "modelo": "qwen2.5vl:3b",
+    "data": "01/09/2023",
+    "vigilante": "Fulano de Tal RE 100",
+    "recebeu_de": "Beltrana da Silva RE 101",
+    "passou_para": "Ciclano Souza RE 102",
+    "horario_passagem": "18:00",
+    "sem_novidades": false,
+    "ocorrencias": [
+      {
+        "descricao": "Lâmpada do corredor do bloco B queimada, comunicada à manutenção",
+        "categoria": "manutencao"
+      }
+    ],
+    "data_origem": "regex",
+    "data_topo": "01/09/2023",
+    "data_valida": true,
+    "motivo": "",
+    "tempo_extracao_s": 21.4,
+    "tempo_data_s": 69.8
+  }
+}
