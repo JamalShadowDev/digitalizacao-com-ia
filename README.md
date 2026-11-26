@@ -80,12 +80,22 @@ Hardware: notebook i7-1355U, 16 GB RAM, sem GPU.
 
 | | Manuscrito (atas) | Impresso (portarias) |
 |---|---|---|
-| CER Qwen2.5-VL | 17% | 0,3% |
-| CER Tesseract | 83% | 12% |
-| Tempo/página Qwen | ~4 min | ~4 min |
+| CER Qwen2.5-VL | 27% | 1,3% |
+| CER Tesseract | 82% | 12,4% |
+| Tempo/página Qwen | ~5 min | ~3 min |
 | Tempo/página Tesseract | ~1 s | ~2 s |
 
-CER (Character Error Rate) = distância de edição entre a transcrição e o gabarito ÷ tamanho do gabarito. A acurácia por campo das atas fica na aba *Avaliação do modelo* da interface.
+CER (Character Error Rate) = distância de edição entre a transcrição e o gabarito ÷ tamanho do gabarito. Acurácia dos campos nas 36 páginas das atas (gabarito manual):
+
+| Campo | IA pura | IA + regras de consistência |
+|---|---|---|
+| Data | 83% | 100% |
+| Vigilante | 50% | 78% |
+| Recebeu de | 36% | 75% |
+| Passou para | 64% | 81% |
+| Tem ocorrência? | 69% | 69% |
+
+As regras usam a estrutura do livro: as datas seguem em ordem (duas páginas por dia) e a passagem de serviço é encadeada (quem passa numa página recebe na seguinte), então cada vigilante é decidido por votação entre três leituras independentes.
 
 ## Limitações e próximos passos
 
